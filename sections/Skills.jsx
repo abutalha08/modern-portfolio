@@ -1,6 +1,6 @@
 "use client";
 
-import { LayoutTemplate, Server, Wrench } from "lucide-react";
+import { LayoutTemplate, Server, Wrench, Layers, Palette, Shield, Component } from "lucide-react";
 import { motion } from "framer-motion";
 import { SiHtml5, SiCss, SiTailwindcss, SiJavascript, SiReact, SiNextdotjs, SiNodedotjs, SiMongodb, SiMysql, SiGithub, SiPostman, SiFigma, SiFirebase } from "react-icons/si";
 import { FaGitAlt } from "react-icons/fa";
@@ -38,7 +38,11 @@ const skillCategories = [
       { name: "VS Code", icon: <VscVscode className="w-4 h-4 text-[#007ACC]" /> },
       { name: "Postman", icon: <SiPostman className="w-4 h-4 text-[#FF6C37]" /> },
       { name: "Figma", icon: <SiFigma className="w-4 h-4 text-[#F24E1E]" /> },
-      { name: "Firebase", icon: <SiFirebase className="w-4 h-4 text-[#FFCA28]" /> }
+      { name: "Firebase", icon: <SiFirebase className="w-4 h-4 text-[#FFCA28]" /> },
+      { name: "Shadcn UI", icon: <Layers className="w-4 h-4 text-foreground" /> },
+      { name: "Daisy UI", icon: <Palette className="w-4 h-4 text-[#5A0EF8]" /> },
+      { name: "HeroUI", icon: <Component className="w-4 h-4 text-[#006FEE]" /> },
+      { name: "BetterAuth", icon: <Shield className="w-4 h-4 text-[#10B981]" /> }
     ],
   },
 ];
