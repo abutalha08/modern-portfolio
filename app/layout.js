@@ -8,8 +8,8 @@ const inter = Inter({
 });
 
 export const metadata = {
-  title: "Md Abu Talha Taufique | Full Stack Web Developer",
-  description: "Premium single-page portfolio of Md Abu Talha Taufique.",
+  title: "Md. Abu Talha Taufique | Full Stack Web Developer",
+  description: "Premium single-page portfolio of Md. Abu Talha Taufique.",
 };
 
 export default function RootLayout({ children }) {

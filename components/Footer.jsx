@@ -18,7 +18,7 @@ export function Footer() {
         </div>
 
         <p className="text-sm text-foreground/60 text-center">
-          &copy; 2026 Md Abu Talha Taufique. All rights reserved.
+          &copy; 2026 Md. Abu Talha Taufique. All rights reserved.
         </p>
 
       </div>

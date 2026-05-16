@@ -86,7 +86,7 @@ export function Hero() {
             </motion.div>
             
             <motion.h1 variants={fadeUp} className="text-5xl md:text-7xl font-bold tracking-tight leading-[1.1]">
-              Hi, I&apos;m <span className="text-gradient">Md Abu Talha Taufique</span>
+              Hi, I&apos;m <span className="text-gradient">Md. Abu Talha Taufique</span>
             </motion.h1>
             
             <motion.h2 variants={fadeUp} className="text-2xl md:text-3xl text-foreground/80 font-medium min-h-[40px] flex items-center">
